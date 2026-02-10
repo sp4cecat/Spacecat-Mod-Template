@@ -25,10 +25,10 @@ if ("DayZ-Mod-Template" -eq $name) {
 }
 
 # Create script folders
-New-Item -Path (Join-Path $current_item.FullName "$template_token\Scripts\1_Core\$prefix") -ItemType Directory
-New-Item -Path (Join-Path $current_item.FullName "$template_token\Scripts\3_Game\$prefix") -ItemType Directory
-New-Item -Path (Join-Path $current_item.FullName "$template_token\Scripts\4_World\$prefix") -ItemType Directory
-New-Item -Path (Join-Path $current_item.FullName "$template_token\Scripts\5_Mission\$prefix") -ItemType Directory
+New-Item -Path (Join-Path $current_item.FullName "$template_token\scripts\1_core") -ItemType Directory
+New-Item -Path (Join-Path $current_item.FullName "$template_token\scripts\3_game") -ItemType Directory
+New-Item -Path (Join-Path $current_item.FullName "$template_token\scripts\4_world") -ItemType Directory
+New-Item -Path (Join-Path $current_item.FullName "$template_token\scripts\5_mission") -ItemType Directory
 
 New-Item -Path (Join-Path $current_item.FullName "Addons") -ItemType Directory
 
