@@ -48,21 +48,21 @@ class CfgMods
 
 			class engineScriptModule 
 			{ 
-				files[] = { "ModTemplate/Scripts/1_Core"};
+				files[] = { "ModTemplate/scripts/1_core"};
 			};
 
 			class gameScriptModule
 			{
-				files[] = { "ModTemplate/Scripts/3_Game" };
+				files[] = { "ModTemplate/scripts/3_game" };
 			};
 			class worldScriptModule
 			{
-				files[] = { "ModTemplate/Scripts/4_World" };
+				files[] = { "ModTemplate/scripts/4_world" };
 			};
 
 			class missionScriptModule 
 			{
-				files[] = { "ModTemplate/Scripts/5_Mission" };
+				files[] = { "ModTemplate/scripts/5_mission" };
 			};
 		};
     };
